@@ -64,7 +64,7 @@ export default function Hero() {
                 Ver Proyectos <ArrowDownIcon />
               </a>
               <a
-                href="/assets/icons/cv-fabian-beltran.pdf"
+                href="/cv-fabian-beltran.pdf"
                 target="_blank"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 text-sm font-semibold hover:border-gray-400 dark:hover:border-gray-500 transition-colors duration-200"
               >
