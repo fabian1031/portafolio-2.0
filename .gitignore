@@ -38,11 +38,11 @@ pnpm-lock.yaml
 .claude/
 
 # Archivos del sitio estático original (reemplazado por React)
-assets/
-css/
-fonts/
-js/
+/assets/
+/css/
+/fonts/
+/js/
 
 # Carpetas de diseño y recursos temporales
-favicon/
-wireframe/
+/favicon/
+/wireframe/
